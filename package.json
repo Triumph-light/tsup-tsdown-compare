@@ -1,0 +1,21 @@
+{
+  "name": "tsup-tsdown-compare",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "tsup:watch": "tsup --watch",
+    "tsdown:watch": "tsdown --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "tsdown": "^0.13.2",
+    "tsup": "^8.5.0"
+  },
+  "dependencies": {
+    "typescript": "^5.9.2"
+  }
+}
